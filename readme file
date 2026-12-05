@@ -1,0 +1,39 @@
+. Data Cleaning (5 marks)
+
+Missing values and outliers
+
+Imputed the mean (rounded to the nearest integer where required) for WarehouseToHome, HourSpendOnApp, OrderAmountHikeFromlastYear and DaySinceLastOrder.
+Imputed the mode for Tenure, CouponUsed and OrderCount.
+Removed outliers by deleting rows where WarehouseToHome is greater than 100.
+
+Inconsistencies
+
+Replaced "Phone" in PreferredLoginDevice and "Mobile" in PreferedOrderCat with "Mobile Phone".
+Standardized PreferredPaymentMode: "COD" became "Cash on Delivery" and "CC" became "Credit Card".
+2. Data Transformation (3 marks)
+Renamed PreferedOrderCat to PreferredOrderCat and HourSpendOnApp to HoursSpentOnApp.
+Created ComplaintReceived ("Yes" if Complain = 1, else "No").
+Created ChurnStatus ("Churned" if Churn = 1, else "Active").
+Dropped the original Churn and Complain columns.
+3. Data Exploration and Analysis (17 marks)
+
+Queries were written to answer the following:
+
+Count of churned and active customers.
+Average tenure and total cashback amount of churned customers.
+Percentage of churned customers who complained.
+City tier with the most churned customers who prefer Laptop & Accessory.
+Most preferred payment mode among active customers.
+Total order amount hike from last year for single customers who prefer mobile phones.
+Average number of devices registered by customers who use UPI.
+City tier with the highest number of customers.
+Gender that used the highest number of coupons.
+Number of customers and maximum hours spent on the app in each preferred order category.
+Total order count for credit card users with the maximum satisfaction score.
+Average satisfaction score of customers who complained.
+Preferred order category among customers who used more than 5 coupons.
+Top 3 preferred order categories by average cashback amount.
+Preferred payment modes of customers with an average tenure of 10 months and more than 500 orders.
+Customers categorized by warehouse distance (Very Close, Close, Moderate, Far) with the churn status breakdown for each.
+Order details of married customers in City Tier-1 whose order count is above the overall average.
+Created the customer_returns table in the ecomm database, inserted the return records, and displayed return details along with customer details for customers who churned and made complaints.
